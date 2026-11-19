@@ -1,24 +1,29 @@
-##  👨‍💻 Sobre mim
+## 👨‍💻 Sobre mim
 
-Olá! Me chamo Cleyber Silva — Engenheiro SRE, Arquiteto em Cloud & Edge Computing, e eterno aprendiz apaixonado por tecnologia, inovação e impacto social. Atuo com foco em automação de infraestrutura, observabilidade de sistemas distribuídos, práticas DevSecOps e arquitetura multicloud (AWS | Azure | GCP). Meu propósito vai além do código: busco usar a tecnologia como ferramenta de transformação, especialmente no terceiro setor, desenvolvendo soluções filantrópicas que conectam pessoas e criam pontes para um futuro mais acessível e digital para todos.
+Olá! Sou **Cleyber Silva** — Arquiteto de Soluções em IA com mais de 15 anos de experiência em infraestrutura, DevSecOps e SRE, e um eterno aprendiz apaixonado por tecnologia, inovação e impacto social.
 
-Atualmente sou SRE Engineer Sênior na Tata Consultancy Services (TCS), alocado no Banco Itaú, onde lidero iniciativas em infraestrutura como código (IaC), escalabilidade em ambientes distribuídos e observabilidade com ferramentas como Datadog, AppDynamics, Prometheus, Grafana e Dynatrace.
+Hoje atuo na **TCS (Tata Consultancy Services)** desenhando soluções para implantações e migrações em larga escala e ferramentas agênticas (MCP, RAG, harness de IA) para dados, IaC, frontend e backend, apoiando grandes clientes corporativos em dezenas de projetos.
 
-Com mais de uma década de estrada na TI, domino tecnologias como Kubernetes, Docker, Terraform, Ansible, GitHub Actions, Azure DevOps, e diversas stacks modernas para backend e frontend (Node.js, .NET, Python, React, Angular).
+### 🚀 No que trabalho
+- 🤖 **IA aplicada:** criação e implantação de servidores MCP com governança de IA, e agentes que automatizam trabalho de engenharia
+- 🔄 **Migrações:** dados e Big Data em larga escala, de on-premises para multi-cloud com Teradata, e modernização de automações do Automation Anywhere para o Power Automate com harness de IA
+- ☁️ **Cloud e plataforma:** AWS, Azure, GCP e OCI, Kubernetes, Terraform, Ansible, GitOps
+- 📈 **SRE e observabilidade:** Datadog, Grafana, Prometheus, OpenTelemetry, AppDynamics, Dynatrace
+- 🎤 **Estratégia:** apresentação de iniciativas e negócios estratégicos a clientes da TCS
 
-📚 Formação Acadêmica:
+Antes disso, passei pela liderança técnica de times de plataforma e DevOps e atuei como SRE em squads de grandes clientes corporativos.
 
-Doutorando e Mestre em Ciências da Educação (Veni Creator Christian University)
-MBA em IA & Big Data (USP – ICMC)
-Pós-graduações em DevOps, SRE, Cloud Architecting, .NET e Edge Computing
+### 🎓 Formação e pesquisa
+- Mestrando em Engenharia de Software — CESAR School (pesquisa: agente de IA para apoio à escrita acadêmica)
+- Doutorando em Ciências da Educação — Veni Creator Christian University
+- MBA em IA & Big Data — USP/ICMC
+- Pós-graduações em DevOps, SRE, Cloud Architecting, .NET e Edge Computing
 
-📜 Certificações em destaque:
-SFPC™, DEPC®, EXIN DevOps Professional
-AWS Cloud Practitioner, Microsoft AZ-900
-Fortinet NSE 1, 2, 3
-Certificações em Cibersegurança e DevOps pela 4Linux, IBSEC, CertiProf
+### 📜 Certificações em destaque
+SFPC™, DEPC®, EXIN DevOps Professional · AWS Cloud Practitioner, Microsoft AZ-900 · Fortinet NSE 1, 2, 3 · Cibersegurança e DevOps (4Linux, IBSEC, CertiProf)
 
-💡 Missão pessoal: Inspirar e apoiar profissionais de TI pelo Brasil, com conteúdo, mentoria e soluções práticas — porque tecnologia só faz sentido quando é compartilhada.
+### 💡 Missão pessoal
+Usar a tecnologia como ferramenta de transformação, especialmente no terceiro setor, e inspirar e apoiar profissionais de TI pelo Brasil com conteúdo, mentoria e soluções práticas — porque tecnologia só faz sentido quando é compartilhada.
 
 📫 Onde me encontrar:<p>
 GitHub: [@cleybersilva](https://github.com/cleybersilva/cleybersilva/)<br>
